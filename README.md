@@ -1,21 +1,22 @@
-# Hi, I'm France 👋
+\# Unisa BSc Computing — Holiday Coding Practice
 
-## About Me
 
-- 🎓 UNISA Student
-- 💻 Learning C++ and Python
-- 🤖 Interested in AI and Automation
-- 📍 Pretoria, South Africa
 
-## Currently Learning
+Practical exercises and mini-projects completed during the academic break to strengthen version control, relational database design, and software development skills.
 
-- C++
-- Python
-- Object-Oriented Programming
-- File Handling
 
-## Goals
 
-- Build practical coding projects
-- Develop software development skills
-- Create AI-powered applications
+\## Focus Areas
+
+\- \*\*Version Control (Git \& GitHub):\*\* Branching, merging, commit hygiene, and remote repository management.
+
+\- \*\*C++ \& Python:\*\* Structured programming, object-oriented principles, and file/database automation.
+
+\- \*\*SQL \& SQLite:\*\* Relational schema design, normalization, and parameterized CRUD queries.
+
+
+
+\## Repository Contents
+
+\- `testing.cpp` — Starter C++ practice file created via feature branch workflow (`week1-cpp`).
+
