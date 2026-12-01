@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS modules(
+module_id INTEGER PRIMARY KEY AUTOINCREMENT,
+module_code TEXT NOT NULL UNIQUE,
+module_name TEXT NOT NULL,
+credits INTEGER NOT NULL,
+status TEXT DEFAULT 'Planned'
+);
